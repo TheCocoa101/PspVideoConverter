@@ -1,0 +1,21 @@
+## .NET / Visual Studio
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.DotSettings.user
+
+## Build / Publish outputs
+publish/
+artifacts/
+*.nupkg
+*.snupkg
+
+## OS / Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
